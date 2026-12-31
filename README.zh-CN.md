@@ -4,6 +4,8 @@
 
 一款适用于 [Frame-Rust](https://github.com/aliumutidiz/frame-rust) 的动态壁纸。假名、汉字和代码符号组成的字符流从屏幕上方落下，彩色波浪在列间流动。动画通过 HTML Canvas 在本地绘制，可离线使用，无需 Steam 或 Wallpaper Engine。
 
+Matrix Kana 特别适合 **OLED 显示器**，深邃的黑色背景让发光的字符格外醒目。搭配**半透明界面**使用时，还能透过窗口和面板看到彩色波浪缓缓流过。
+
 ![黑色背景上发光的日文字符流，字符大小为 16 像素](docs/detail.png)
 
 ## 安装

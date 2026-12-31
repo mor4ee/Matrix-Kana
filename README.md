@@ -4,6 +4,8 @@
 
 A live wallpaper for [Frame-Rust](https://github.com/aliumutidiz/frame-rust). A wave of colour moves through falling columns of kana, kanji and code. The animation runs locally on an HTML canvas and works offline without Steam or Wallpaper Engine.
 
+Matrix Kana looks especially striking on **OLED monitors**, where the glowing characters stand out against deep black. Try it with a **translucent interface** to see the colour wave drift behind your windows and panels.
+
 ![Glowing columns of Japanese characters on black, shown at 16 px](docs/detail.png)
 
 ## Install

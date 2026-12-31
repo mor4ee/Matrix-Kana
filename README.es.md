@@ -4,6 +4,8 @@
 
 Fondo animado para [Frame-Rust](https://github.com/aliumutidiz/frame-rust). Una onda de color recorre columnas de kana, kanji y símbolos de código que caen sobre un fondo negro. La animación se dibuja en un lienzo HTML y funciona sin conexión, sin Steam ni Wallpaper Engine.
 
+Matrix Kana luce especialmente bien en **monitores OLED**, donde los caracteres luminosos destacan sobre un negro profundo. Prueba el fondo con una **interfaz translúcida** para ver cómo la onda de color se desliza por detrás de las ventanas y los paneles.
+
 ![Columnas de caracteres japoneses luminosos de 16 px sobre un fondo negro](docs/detail.png)
 
 ## Instalación
