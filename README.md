@@ -1,12 +1,10 @@
-# Matrix Kana for Frame-Rust
+# [![Matrix Kana for Frame-Rust](docs/cover.png)](docs/cover-original.png)
 
 **English** · [Русский](README.ru.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md)
 
 A live wallpaper for [Frame-Rust](https://github.com/aliumutidiz/frame-rust). A wave of colour moves through falling columns of kana, kanji and code. The animation runs locally on an HTML canvas and works offline without Steam or Wallpaper Engine.
 
 Matrix Kana looks especially striking on **OLED monitors**, where the glowing characters stand out against deep black. Try it with a **translucent interface** to see the colour wave drift behind your windows and panels.
-
-![Glowing columns of Japanese characters on black, shown at 16 px](docs/detail.png)
 
 ## Install
 
@@ -19,6 +17,8 @@ Matrix Kana looks especially striking on **OLED monitors**, where the glowing ch
 Frame-Rust 3.9.0 reads custom labels from the wallpaper. To switch languages, import the corresponding ZIP. All four editions have the same animation and defaults.
 
 ## Two looks to try
+
+![Glowing columns of Japanese characters on black, shown at 16 px](docs/detail.png)
 
 | Setting | Default | Screenshot above |
 | --- | ---: | ---: |

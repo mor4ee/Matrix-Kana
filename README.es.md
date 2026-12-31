@@ -1,12 +1,10 @@
-# Matrix Kana para Frame-Rust
+# [![Matrix Kana para Frame-Rust](docs/cover.png)](docs/cover-original.png)
 
 [English](README.md) · [Русский](README.ru.md) · **Español** · [简体中文](README.zh-CN.md)
 
 Fondo animado para [Frame-Rust](https://github.com/aliumutidiz/frame-rust). Una onda de color recorre columnas de kana, kanji y símbolos de código que caen sobre un fondo negro. La animación se dibuja en un lienzo HTML y funciona sin conexión, sin Steam ni Wallpaper Engine.
 
 Matrix Kana luce especialmente bien en **monitores OLED**, donde los caracteres luminosos destacan sobre un negro profundo. Prueba el fondo con una **interfaz translúcida** para ver cómo la onda de color se desliza por detrás de las ventanas y los paneles.
-
-![Columnas de caracteres japoneses luminosos de 16 px sobre un fondo negro](docs/detail.png)
 
 ## Instalación
 
@@ -19,6 +17,8 @@ Matrix Kana luce especialmente bien en **monitores OLED**, donde los caracteres 
 Frame-Rust 3.9.0 lee los nombres de los ajustes del propio fondo. Para cambiar el idioma, importa el ZIP correspondiente. La animación y los valores iniciales son iguales en las cuatro versiones.
 
 ## Cómo reproducir el aspecto de la captura
+
+![Columnas de caracteres japoneses luminosos de 16 px sobre un fondo negro](docs/detail.png)
 
 | Ajuste | Predeterminado | Captura superior |
 | --- | ---: | ---: |
