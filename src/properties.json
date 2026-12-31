@@ -1,0 +1,199 @@
+{
+  "f2speed": {
+    "type": "slider",
+    "min": 0,
+    "max": 99,
+    "value": 30
+  },
+  "SymbolPreset": {
+    "type": "combo",
+    "value": "extended",
+    "options": [
+      "extended",
+      "kana",
+      "original"
+    ]
+  },
+  "e2fontSize": {
+    "type": "slider",
+    "min": 4,
+    "max": 100,
+    "value": 7
+  },
+  "ColumnWidth": {
+    "type": "slider",
+    "min": 50,
+    "max": 150,
+    "value": 100
+  },
+  "MirrorSymbolsbool": {
+    "type": "bool",
+    "value": true
+  },
+  "gaps": {
+    "type": "slider",
+    "min": 0,
+    "max": 90,
+    "value": 60
+  },
+  "f1taillength": {
+    "type": "slider",
+    "min": 1,
+    "max": 50,
+    "value": 17
+  },
+  "Density": {
+    "type": "slider",
+    "min": 1,
+    "max": 100,
+    "value": 40
+  },
+  "fxTitle": {
+    "type": "text",
+    "value": ""
+  },
+  "leaders": {
+    "type": "bool",
+    "value": true
+  },
+  "bloom": {
+    "type": "bool",
+    "value": true
+  },
+  "mutate": {
+    "type": "bool",
+    "value": true
+  },
+  "twins": {
+    "type": "bool",
+    "value": true
+  },
+  "erasers": {
+    "type": "bool",
+    "value": true
+  },
+  "refill": {
+    "type": "bool",
+    "value": true
+  },
+  "stammer": {
+    "type": "bool",
+    "value": true
+  },
+  "grain": {
+    "type": "bool",
+    "value": true
+  },
+  "tuningTitle": {
+    "type": "text",
+    "value": ""
+  },
+  "leaderLight": {
+    "type": "slider",
+    "min": 1,
+    "max": 100,
+    "value": 55
+  },
+  "glowPower": {
+    "type": "slider",
+    "min": 0,
+    "max": 200,
+    "value": 45
+  },
+  "glowRadius": {
+    "type": "slider",
+    "min": 1,
+    "max": 30,
+    "value": 8
+  },
+  "changeSteps": {
+    "type": "slider",
+    "min": 2,
+    "max": 60,
+    "value": 12
+  },
+  "twinRate": {
+    "type": "slider",
+    "min": 1,
+    "max": 100,
+    "value": 26
+  },
+  "eraseRate": {
+    "type": "slider",
+    "min": 1,
+    "max": 100,
+    "value": 30
+  },
+  "refillRate": {
+    "type": "slider",
+    "min": 1,
+    "max": 100,
+    "value": 22
+  },
+  "stallRate": {
+    "type": "slider",
+    "min": 1,
+    "max": 120,
+    "value": 14
+  },
+  "grainPower": {
+    "type": "slider",
+    "min": 1,
+    "max": 100,
+    "value": 15
+  },
+  "waveTitle": {
+    "type": "text",
+    "value": ""
+  },
+  "e5Colorwavebool": {
+    "type": "bool",
+    "value": true
+  },
+  "ColorWaveSpeed": {
+    "type": "slider",
+    "min": 1,
+    "max": 100,
+    "value": 50
+  },
+  "ColorWaveReversebool": {
+    "type": "bool",
+    "value": false
+  },
+  "GradientDirection": {
+    "type": "combo",
+    "value": "horizontal",
+    "options": [
+      "horizontal",
+      "vertical"
+    ]
+  },
+  "wec_e": {
+    "type": "bool",
+    "value": true
+  },
+  "wec_brs": {
+    "type": "slider",
+    "min": 0,
+    "max": 100,
+    "value": 41
+  },
+  "wec_con": {
+    "type": "slider",
+    "min": 0,
+    "max": 100,
+    "value": 56
+  },
+  "wec_sa": {
+    "type": "slider",
+    "min": 0,
+    "max": 100,
+    "value": 65
+  },
+  "wec_hue": {
+    "type": "slider",
+    "min": 0,
+    "max": 100,
+    "value": 50
+  }
+}
